@@ -1,0 +1,70 @@
+/*reset básico*/
+*{
+    box-sizing: border-box;
+    padding: 0%;
+    margin: 0%;
+}
+
+.casa{
+    text-align: center;
+    display: grid;/*ativar o display grid*/
+    grid-template-columns: 1fr 2fr 1fr 2fr;/*definir o temanho das colunas com fr (fração) para se adaptar com todo tipo de  tela*/
+    grid-template-rows: 2fr 1fr 3fr;
+    height: 100vh ;/*altura que vai ocupar da tela*/
+    grid-template-areas: 
+    "corredor2 quarto2 banheiro quarto1"
+    "corredor2 dispensa corredor suite"
+    "garagem cozinha sala sala"
+    
+    ;/*desenhar as áreas em que vão ficar*/
+
+}
+
+.garagem{
+    background-color: lightslategray;
+    grid-area: garagem;/*definir o nome do header*/
+}
+
+.quarto2{
+    background-color: lightgreen;
+    grid-area: quarto2;
+}
+
+.banheiro{
+    background-color: lightsalmon;
+    grid-area: banheiro;
+}
+
+.quarto1{
+    background-color: lightpink;
+    grid-area: quarto1;
+}
+.corredor2{
+    background-color: white;
+    grid-area: corredor;
+}
+
+.dispensa{
+    background-color: rgba(32, 178, 171, 0.767);
+    grid-area: dispensa;
+}
+
+.corredor{
+    background-color: white;
+    grid-area: corredor;
+}
+
+.suite{
+    background-color: lightgrey;
+    grid-area: suite;
+}
+
+.cozinha{
+    background-color: lightcoral;
+    grid-area: cozinha;
+}
+
+.sala{
+    background-color: lightsteelblue;
+    grid-area: sala;
+}
